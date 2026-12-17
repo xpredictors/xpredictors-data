@@ -1,119 +1,119 @@
 {
-  "updated": "2026-12-16 20:32 ET",
+  "updated": "2026-12-17 18:46 ET",
   "stocks": {
     "AAPL": {
       "symbol": "AAPL",
-      "price": NaN,
-      "prevClose": 327.68,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 328.73,
+      "prevClose": 326.57,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MSFT": {
       "symbol": "MSFT",
-      "price": NaN,
-      "prevClose": 422.28,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 439.2,
+      "prevClose": 422.29,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GOOGL": {
       "symbol": "GOOGL",
-      "price": NaN,
-      "prevClose": 262.57,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 279.92,
+      "prevClose": 266.0,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AMZN": {
       "symbol": "AMZN",
-      "price": NaN,
-      "prevClose": 250.87,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 259.43,
+      "prevClose": 250.29,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TSLA": {
       "symbol": "TSLA",
-      "price": NaN,
-      "prevClose": 366.18,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 376.03,
+      "prevClose": 363.56,
+      "updated": "2026-12-17 18:46 ET"
     },
     "META": {
       "symbol": "META",
-      "price": NaN,
-      "prevClose": 657.72,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 703.8,
+      "prevClose": 677.91,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NVDA": {
       "symbol": "NVDA",
-      "price": NaN,
-      "prevClose": 119.22,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 137.77,
+      "prevClose": 123.28,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AMD": {
       "symbol": "AMD",
-      "price": NaN,
-      "prevClose": 415.79,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 507.18,
+      "prevClose": 454.45,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NFLX": {
       "symbol": "NFLX",
-      "price": NaN,
-      "prevClose": 58.57,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 60.48,
+      "prevClose": 59.6,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DIS": {
       "symbol": "DIS",
-      "price": NaN,
-      "prevClose": 129.72,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 126.37,
+      "prevClose": 126.24,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PYPL": {
       "symbol": "PYPL",
-      "price": NaN,
-      "prevClose": 53.05,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 54.24,
+      "prevClose": 53.67,
+      "updated": "2026-12-17 18:46 ET"
     },
     "XYZ": {
       "symbol": "XYZ",
-      "price": NaN,
-      "prevClose": 72.18,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 73.54,
+      "prevClose": 72.76,
+      "updated": "2026-12-17 18:46 ET"
     },
     "COIN": {
       "symbol": "COIN",
-      "price": NaN,
-      "prevClose": 90.3,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 92.87,
+      "prevClose": 86.57,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SHOP": {
       "symbol": "SHOP",
-      "price": NaN,
-      "prevClose": 168.52,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 166.63,
+      "prevClose": 168.26,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UBER": {
       "symbol": "UBER",
-      "price": NaN,
-      "prevClose": 57.61,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 58.93,
+      "prevClose": 58.3,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LYFT": {
       "symbol": "LYFT",
-      "price": NaN,
-      "prevClose": 14.11,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 14.56,
+      "prevClose": 14.48,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SNAP": {
       "symbol": "SNAP",
-      "price": NaN,
-      "prevClose": 5.27,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 5.58,
+      "prevClose": 5.31,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SPOT": {
       "symbol": "SPOT",
-      "price": NaN,
-      "prevClose": 612.82,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 582.15,
+      "prevClose": 612.5,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RBLX": {
       "symbol": "RBLX",
-      "price": NaN,
-      "prevClose": 71.65,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 71.48,
+      "prevClose": 69.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ROKU": {
       "symbol": "ROKU",
@@ -123,213 +123,213 @@
     },
     "HOOD": {
       "symbol": "HOOD",
-      "price": NaN,
-      "prevClose": 63.93,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 72.43,
+      "prevClose": 64.6,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SOFI": {
       "symbol": "SOFI",
-      "price": NaN,
-      "prevClose": 12.04,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 12.61,
+      "prevClose": 11.98,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PLTR": {
       "symbol": "PLTR",
-      "price": NaN,
-      "prevClose": 177.96,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 194.8,
+      "prevClose": 182.96,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ABNB": {
       "symbol": "ABNB",
-      "price": NaN,
-      "prevClose": 180.12,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 182.45,
+      "prevClose": 182.21,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DASH": {
       "symbol": "DASH",
-      "price": NaN,
-      "prevClose": 167.88,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 169.94,
+      "prevClose": 166.06,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SNOW": {
       "symbol": "SNOW",
-      "price": NaN,
-      "prevClose": 281.93,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 285.05,
+      "prevClose": 280.84,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NET": {
       "symbol": "NET",
-      "price": NaN,
-      "prevClose": 343.54,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 366.05,
+      "prevClose": 348.51,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DKNG": {
       "symbol": "DKNG",
-      "price": NaN,
-      "prevClose": 16.1,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 16.98,
+      "prevClose": 15.7,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PINS": {
       "symbol": "PINS",
-      "price": NaN,
-      "prevClose": 19.35,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 19.83,
+      "prevClose": 19.02,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TWLO": {
       "symbol": "TWLO",
-      "price": NaN,
-      "prevClose": 176.66,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 177.18,
+      "prevClose": 179.11,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ZM": {
       "symbol": "ZM",
-      "price": NaN,
-      "prevClose": 88.72,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 88.42,
+      "prevClose": 89.38,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DOCU": {
       "symbol": "DOCU",
-      "price": NaN,
-      "prevClose": 79.08,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 78.32,
+      "prevClose": 80.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CRM": {
       "symbol": "CRM",
-      "price": NaN,
-      "prevClose": 161.1,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 159.24,
+      "prevClose": 156.77,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ORCL": {
       "symbol": "ORCL",
-      "price": NaN,
-      "prevClose": 108.32,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 120.01,
+      "prevClose": 112.42,
+      "updated": "2026-12-17 18:46 ET"
     },
     "INTC": {
       "symbol": "INTC",
-      "price": NaN,
-      "prevClose": 51.32,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 58.59,
+      "prevClose": 53.65,
+      "updated": "2026-12-17 18:46 ET"
     },
     "IBM": {
       "symbol": "IBM",
-      "price": NaN,
-      "prevClose": 265.64,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 270.82,
+      "prevClose": 267.77,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CSCO": {
       "symbol": "CSCO",
-      "price": NaN,
-      "prevClose": 118.44,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 125.22,
+      "prevClose": 120.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ADBE": {
       "symbol": "ADBE",
-      "price": NaN,
-      "prevClose": 198.12,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 202.45,
+      "prevClose": 201.28,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NOW": {
       "symbol": "NOW",
-      "price": NaN,
-      "prevClose": 77.27,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 79.14,
+      "prevClose": 75.91,
+      "updated": "2026-12-17 18:46 ET"
     },
     "INTU": {
       "symbol": "INTU",
-      "price": NaN,
-      "prevClose": 273.0,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 274.02,
+      "prevClose": 269.89,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TXN": {
       "symbol": "TXN",
-      "price": NaN,
-      "prevClose": 259.04,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 290.88,
+      "prevClose": 273.26,
+      "updated": "2026-12-17 18:46 ET"
     },
     "QCOM": {
       "symbol": "QCOM",
-      "price": NaN,
-      "prevClose": 145.98,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 168.01,
+      "prevClose": 157.21,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AVGO": {
       "symbol": "AVGO",
-      "price": NaN,
-      "prevClose": 349.95,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 389.05,
+      "prevClose": 360.68,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MU": {
       "symbol": "MU",
-      "price": NaN,
-      "prevClose": 743.26,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 859.81,
+      "prevClose": 801.79,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AMAT": {
       "symbol": "AMAT",
-      "price": NaN,
-      "prevClose": 290.13,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 326.57,
+      "prevClose": 304.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LRCX": {
       "symbol": "LRCX",
-      "price": NaN,
-      "prevClose": 171.27,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 199.65,
+      "prevClose": 184.87,
+      "updated": "2026-12-17 18:46 ET"
     },
     "KLAC": {
       "symbol": "KLAC",
-      "price": NaN,
-      "prevClose": 132.71,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 151.3,
+      "prevClose": 140.91,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MRVL": {
       "symbol": "MRVL",
-      "price": NaN,
-      "prevClose": 149.16,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 176.68,
+      "prevClose": 159.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ON": {
       "symbol": "ON",
-      "price": NaN,
-      "prevClose": 60.61,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 70.8,
+      "prevClose": 64.65,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ARM": {
       "symbol": "ARM",
-      "price": NaN,
-      "prevClose": 156.44,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 192.6,
+      "prevClose": 170.79,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SMCI": {
       "symbol": "SMCI",
-      "price": NaN,
-      "prevClose": 21.09,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 25.44,
+      "prevClose": 23.04,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DELL": {
       "symbol": "DELL",
-      "price": NaN,
-      "prevClose": 298.3,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 349.76,
+      "prevClose": 322.7,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HPE": {
       "symbol": "HPE",
-      "price": NaN,
-      "prevClose": 42.64,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 47.15,
+      "prevClose": 44.36,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WDC": {
       "symbol": "WDC",
-      "price": NaN,
-      "prevClose": 313.16,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 380.03,
+      "prevClose": 347.8,
+      "updated": "2026-12-17 18:46 ET"
     },
     "STX": {
       "symbol": "STX",
-      "price": NaN,
-      "prevClose": 510.69,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 630.78,
+      "prevClose": 567.56,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PSTG": {
       "symbol": "PSTG",
@@ -339,669 +339,669 @@
     },
     "JPM": {
       "symbol": "JPM",
-      "price": NaN,
-      "prevClose": 290.41,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 300.9,
+      "prevClose": 292.01,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BAC": {
       "symbol": "BAC",
-      "price": NaN,
-      "prevClose": 44.21,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 46.11,
+      "prevClose": 44.78,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WFC": {
       "symbol": "WFC",
-      "price": NaN,
-      "prevClose": 73.23,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 76.95,
+      "prevClose": 74.24,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GS": {
       "symbol": "GS",
-      "price": NaN,
-      "prevClose": 773.76,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 814.51,
+      "prevClose": 792.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MS": {
       "symbol": "MS",
-      "price": NaN,
-      "prevClose": 158.24,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 167.8,
+      "prevClose": 161.36,
+      "updated": "2026-12-17 18:46 ET"
     },
     "C": {
       "symbol": "C",
-      "price": NaN,
-      "prevClose": 104.29,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 108.27,
+      "prevClose": 105.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BLK": {
       "symbol": "BLK",
-      "price": NaN,
-      "prevClose": 1061.13,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1093.04,
+      "prevClose": 1082.6,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SCHW": {
       "symbol": "SCHW",
-      "price": NaN,
-      "prevClose": 89.12,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 91.96,
+      "prevClose": 89.52,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AXP": {
       "symbol": "AXP",
-      "price": NaN,
-      "prevClose": 289.59,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 298.12,
+      "prevClose": 289.07,
+      "updated": "2026-12-17 18:46 ET"
     },
     "V": {
       "symbol": "V",
-      "price": NaN,
-      "prevClose": 417.06,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 423.64,
+      "prevClose": 418.96,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MA": {
       "symbol": "MA",
-      "price": NaN,
-      "prevClose": 639.88,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 645.77,
+      "prevClose": 642.64,
+      "updated": "2026-12-17 18:46 ET"
     },
     "COF": {
       "symbol": "COF",
-      "price": NaN,
-      "prevClose": 163.96,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 169.27,
+      "prevClose": 163.51,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SYF": {
       "symbol": "SYF",
-      "price": NaN,
-      "prevClose": 59.35,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 61.82,
+      "prevClose": 60.06,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ALLY": {
       "symbol": "ALLY",
-      "price": NaN,
-      "prevClose": 34.98,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 35.94,
+      "prevClose": 35.28,
+      "updated": "2026-12-17 18:46 ET"
     },
     "JNJ": {
       "symbol": "JNJ",
-      "price": NaN,
-      "prevClose": 255.67,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 252.92,
+      "prevClose": 253.5,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UNH": {
       "symbol": "UNH",
-      "price": NaN,
-      "prevClose": 337.76,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 349.16,
+      "prevClose": 338.88,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PFE": {
       "symbol": "PFE",
-      "price": NaN,
-      "prevClose": 26.59,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 26.01,
+      "prevClose": 25.5,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ABBV": {
       "symbol": "ABBV",
-      "price": NaN,
-      "prevClose": 280.53,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 284.88,
+      "prevClose": 284.5,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TMO": {
       "symbol": "TMO",
-      "price": NaN,
-      "prevClose": 662.67,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 712.05,
+      "prevClose": 698.45,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ABT": {
       "symbol": "ABT",
-      "price": NaN,
-      "prevClose": 103.45,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 103.69,
+      "prevClose": 104.79,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DHR": {
       "symbol": "DHR",
-      "price": NaN,
-      "prevClose": 221.93,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 234.16,
+      "prevClose": 231.24,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LLY": {
       "symbol": "LLY",
-      "price": NaN,
-      "prevClose": 1347.48,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1325.0,
+      "prevClose": 1331.11,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MRK": {
       "symbol": "MRK",
-      "price": NaN,
-      "prevClose": 135.94,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 137.89,
+      "prevClose": 134.27,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BMY": {
       "symbol": "BMY",
-      "price": NaN,
-      "prevClose": 53.5,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 53.93,
+      "prevClose": 53.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AMGN": {
       "symbol": "AMGN",
-      "price": NaN,
-      "prevClose": 464.08,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 471.95,
+      "prevClose": 466.91,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GILD": {
       "symbol": "GILD",
-      "price": NaN,
-      "prevClose": 154.43,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 154.56,
+      "prevClose": 155.24,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VRTX": {
       "symbol": "VRTX",
-      "price": NaN,
-      "prevClose": 519.85,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 528.35,
+      "prevClose": 516.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BIIB": {
       "symbol": "BIIB",
-      "price": NaN,
-      "prevClose": 294.4,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 296.52,
+      "prevClose": 298.86,
+      "updated": "2026-12-17 18:46 ET"
     },
     "REGN": {
       "symbol": "REGN",
-      "price": NaN,
-      "prevClose": 1010.46,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1023.72,
+      "prevClose": 1022.52,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MRNA": {
       "symbol": "MRNA",
-      "price": NaN,
-      "prevClose": 218.63,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 242.05,
+      "prevClose": 220.83,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BNTX": {
       "symbol": "BNTX",
-      "price": NaN,
-      "prevClose": 83.33,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 86.28,
+      "prevClose": 83.18,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NVAX": {
       "symbol": "NVAX",
-      "price": NaN,
-      "prevClose": 7.19,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 7.5,
+      "prevClose": 6.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "XOM": {
       "symbol": "XOM",
-      "price": NaN,
-      "prevClose": 146.63,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 150.13,
+      "prevClose": 146.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CVX": {
       "symbol": "CVX",
-      "price": NaN,
-      "prevClose": 191.42,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 196.74,
+      "prevClose": 192.81,
+      "updated": "2026-12-17 18:46 ET"
     },
     "COP": {
       "symbol": "COP",
-      "price": NaN,
-      "prevClose": 123.04,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 127.07,
+      "prevClose": 123.54,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SLB": {
       "symbol": "SLB",
-      "price": NaN,
-      "prevClose": 41.79,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 43.41,
+      "prevClose": 41.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "EOG": {
       "symbol": "EOG",
-      "price": NaN,
-      "prevClose": 135.63,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 138.6,
+      "prevClose": 134.25,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MPC": {
       "symbol": "MPC",
-      "price": NaN,
-      "prevClose": 335.3,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 353.0,
+      "prevClose": 340.47,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VLO": {
       "symbol": "VLO",
-      "price": NaN,
-      "prevClose": 327.2,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 347.49,
+      "prevClose": 333.48,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PSX": {
       "symbol": "PSX",
-      "price": NaN,
-      "prevClose": 229.95,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 241.44,
+      "prevClose": 234.98,
+      "updated": "2026-12-17 18:46 ET"
     },
     "OXY": {
       "symbol": "OXY",
-      "price": NaN,
-      "prevClose": 47.85,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 49.24,
+      "prevClose": 48.34,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HAL": {
       "symbol": "HAL",
-      "price": NaN,
-      "prevClose": 26.97,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 28.66,
+      "prevClose": 27.68,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DVN": {
       "symbol": "DVN",
-      "price": NaN,
-      "prevClose": 39.5,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 39.88,
+      "prevClose": 39.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "FANG": {
       "symbol": "FANG",
-      "price": NaN,
-      "prevClose": 162.85,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 166.49,
+      "prevClose": 162.59,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WMT": {
       "symbol": "WMT",
-      "price": NaN,
-      "prevClose": 120.36,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 120.12,
+      "prevClose": 119.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "COST": {
       "symbol": "COST",
-      "price": NaN,
-      "prevClose": 1011.81,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1019.7,
+      "prevClose": 1013.51,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HD": {
       "symbol": "HD",
-      "price": NaN,
-      "prevClose": 330.34,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 330.11,
+      "prevClose": 328.54,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LOW": {
       "symbol": "LOW",
-      "price": NaN,
-      "prevClose": 216.74,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 215.64,
+      "prevClose": 215.51,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TGT": {
       "symbol": "TGT",
-      "price": NaN,
-      "prevClose": 158.61,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 163.19,
+      "prevClose": 162.37,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TJX": {
       "symbol": "TJX",
-      "price": NaN,
-      "prevClose": 136.29,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 138.8,
+      "prevClose": 139.82,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ROST": {
       "symbol": "ROST",
-      "price": NaN,
-      "prevClose": 192.51,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 198.21,
+      "prevClose": 197.99,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DG": {
       "symbol": "DG",
-      "price": NaN,
-      "prevClose": 137.2,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 140.44,
+      "prevClose": 137.27,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DLTR": {
       "symbol": "DLTR",
-      "price": NaN,
-      "prevClose": 142.38,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 147.5,
+      "prevClose": 146.71,
+      "updated": "2026-12-17 18:46 ET"
     },
     "KR": {
       "symbol": "KR",
-      "price": NaN,
-      "prevClose": 66.18,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 67.38,
+      "prevClose": 67.35,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NKE": {
       "symbol": "NKE",
-      "price": NaN,
-      "prevClose": 33.8,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 34.01,
+      "prevClose": 33.59,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SBUX": {
       "symbol": "SBUX",
-      "price": NaN,
-      "prevClose": 102.9,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 102.78,
+      "prevClose": 100.61,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MCD": {
       "symbol": "MCD",
-      "price": NaN,
-      "prevClose": 282.71,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 279.68,
+      "prevClose": 279.0,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CMG": {
       "symbol": "CMG",
-      "price": NaN,
-      "prevClose": 37.1,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 34.59,
+      "prevClose": 35.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "YUM": {
       "symbol": "YUM",
-      "price": NaN,
-      "prevClose": 168.4,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 163.93,
+      "prevClose": 164.99,
+      "updated": "2026-12-17 18:46 ET"
     },
     "QSR": {
       "symbol": "QSR",
-      "price": NaN,
-      "prevClose": 78.38,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 77.57,
+      "prevClose": 77.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WEN": {
       "symbol": "WEN",
-      "price": NaN,
-      "prevClose": 9.44,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 9.62,
+      "prevClose": 9.24,
+      "updated": "2026-12-17 18:46 ET"
     },
     "JACK": {
       "symbol": "JACK",
-      "price": NaN,
-      "prevClose": 11.84,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.72,
+      "prevClose": 11.57,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DPZ": {
       "symbol": "DPZ",
-      "price": NaN,
-      "prevClose": 360.07,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 361.44,
+      "prevClose": 362.06,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BA": {
       "symbol": "BA",
-      "price": NaN,
-      "prevClose": 150.17,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 152.2,
+      "prevClose": 150.52,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LMT": {
       "symbol": "LMT",
-      "price": NaN,
-      "prevClose": 588.22,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 582.65,
+      "prevClose": 578.3,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RTX": {
       "symbol": "RTX",
-      "price": NaN,
-      "prevClose": 199.65,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 196.59,
+      "prevClose": 196.61,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GE": {
       "symbol": "GE",
-      "price": NaN,
-      "prevClose": 329.15,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 331.85,
+      "prevClose": 320.2,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CAT": {
       "symbol": "CAT",
-      "price": NaN,
-      "prevClose": 528.5,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 569.64,
+      "prevClose": 544.63,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DE": {
       "symbol": "DE",
-      "price": NaN,
-      "prevClose": 612.11,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 613.52,
+      "prevClose": 604.01,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HON": {
       "symbol": "HON",
-      "price": NaN,
-      "prevClose": 217.28,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 221.11,
+      "prevClose": 215.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MMM": {
       "symbol": "MMM",
-      "price": NaN,
-      "prevClose": 178.25,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 181.65,
+      "prevClose": 178.65,
+      "updated": "2026-12-17 18:46 ET"
     },
     "EMR": {
       "symbol": "EMR",
-      "price": NaN,
-      "prevClose": 150.33,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 159.3,
+      "prevClose": 156.92,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ITW": {
       "symbol": "ITW",
-      "price": NaN,
-      "prevClose": 266.65,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 271.24,
+      "prevClose": 267.56,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UPS": {
       "symbol": "UPS",
-      "price": NaN,
-      "prevClose": 107.17,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 109.16,
+      "prevClose": 107.69,
+      "updated": "2026-12-17 18:46 ET"
     },
     "FDX": {
       "symbol": "FDX",
-      "price": NaN,
-      "prevClose": 289.7,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 299.65,
+      "prevClose": 292.2,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DAL": {
       "symbol": "DAL",
-      "price": NaN,
-      "prevClose": 80.37,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 80.11,
+      "prevClose": 79.4,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UAL": {
       "symbol": "UAL",
-      "price": NaN,
-      "prevClose": 108.03,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 105.2,
+      "prevClose": 104.75,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AAL": {
       "symbol": "AAL",
-      "price": NaN,
-      "prevClose": 12.48,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 12.01,
+      "prevClose": 12.01,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LUV": {
       "symbol": "LUV",
-      "price": NaN,
-      "prevClose": 42.34,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 41.12,
+      "prevClose": 41.23,
+      "updated": "2026-12-17 18:46 ET"
     },
     "JBLU": {
       "symbol": "JBLU",
-      "price": NaN,
-      "prevClose": 3.32,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 3.36,
+      "prevClose": 3.3,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CCL": {
       "symbol": "CCL",
-      "price": NaN,
-      "prevClose": 28.31,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 29.34,
+      "prevClose": 28.68,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RCL": {
       "symbol": "RCL",
-      "price": NaN,
-      "prevClose": 309.47,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 307.08,
+      "prevClose": 306.17,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NCLH": {
       "symbol": "NCLH",
-      "price": NaN,
-      "prevClose": 17.75,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 18.24,
+      "prevClose": 17.87,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MAR": {
       "symbol": "MAR",
-      "price": NaN,
-      "prevClose": 398.01,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 398.22,
+      "prevClose": 395.77,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HLT": {
       "symbol": "HLT",
-      "price": NaN,
-      "prevClose": 351.64,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 350.51,
+      "prevClose": 350.29,
+      "updated": "2026-12-17 18:46 ET"
     },
     "H": {
       "symbol": "H",
-      "price": NaN,
-      "prevClose": 182.95,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 184.97,
+      "prevClose": 181.27,
+      "updated": "2026-12-17 18:46 ET"
     },
     "F": {
       "symbol": "F",
-      "price": NaN,
-      "prevClose": 11.37,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.61,
+      "prevClose": 11.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GM": {
       "symbol": "GM",
-      "price": NaN,
-      "prevClose": 80.89,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 83.37,
+      "prevClose": 82.55,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RIVN": {
       "symbol": "RIVN",
-      "price": NaN,
-      "prevClose": 11.61,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.82,
+      "prevClose": 11.65,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LCID": {
       "symbol": "LCID",
-      "price": NaN,
-      "prevClose": 2.69,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 2.99,
+      "prevClose": 2.77,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NIO": {
       "symbol": "NIO",
-      "price": NaN,
-      "prevClose": 2.58,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 2.53,
+      "prevClose": 2.52,
+      "updated": "2026-12-17 18:46 ET"
     },
     "XPEV": {
       "symbol": "XPEV",
-      "price": NaN,
-      "prevClose": 8.91,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 8.82,
+      "prevClose": 8.62,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LI": {
       "symbol": "LI",
-      "price": NaN,
-      "prevClose": 11.77,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.38,
+      "prevClose": 11.31,
+      "updated": "2026-12-17 18:46 ET"
     },
     "STLA": {
       "symbol": "STLA",
-      "price": NaN,
-      "prevClose": 3.02,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 2.82,
+      "prevClose": 2.73,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TM": {
       "symbol": "TM",
-      "price": NaN,
-      "prevClose": 209.0,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 202.36,
+      "prevClose": 202.59,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HMC": {
       "symbol": "HMC",
-      "price": NaN,
-      "prevClose": 33.98,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 33.02,
+      "prevClose": 33.13,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PDD": {
       "symbol": "PDD",
-      "price": NaN,
-      "prevClose": 87.45,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 86.29,
+      "prevClose": 86.53,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BABA": {
       "symbol": "BABA",
-      "price": NaN,
-      "prevClose": 82.9,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 83.58,
+      "prevClose": 82.92,
+      "updated": "2026-12-17 18:46 ET"
     },
     "JD": {
       "symbol": "JD",
-      "price": NaN,
-      "prevClose": 26.55,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 26.36,
+      "prevClose": 26.26,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BIDU": {
       "symbol": "BIDU",
-      "price": NaN,
-      "prevClose": 62.31,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 61.9,
+      "prevClose": 61.44,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TME": {
       "symbol": "TME",
-      "price": NaN,
-      "prevClose": 10.66,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 10.34,
+      "prevClose": 10.34,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BEKE": {
       "symbol": "BEKE",
-      "price": NaN,
-      "prevClose": 18.58,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 18.09,
+      "prevClose": 18.41,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BILI": {
       "symbol": "BILI",
-      "price": NaN,
-      "prevClose": 12.82,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 12.48,
+      "prevClose": 12.57,
+      "updated": "2026-12-17 18:46 ET"
     },
     "IQ": {
       "symbol": "IQ",
-      "price": NaN,
-      "prevClose": 0.52,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 0.45,
+      "prevClose": 0.45,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NTES": {
       "symbol": "NTES",
-      "price": NaN,
-      "prevClose": 108.61,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 106.09,
+      "prevClose": 107.09,
+      "updated": "2026-12-17 18:46 ET"
     },
     "T": {
       "symbol": "T",
-      "price": NaN,
-      "prevClose": 22.3,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 22.76,
+      "prevClose": 22.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VZ": {
       "symbol": "VZ",
-      "price": NaN,
-      "prevClose": 47.8,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 48.47,
+      "prevClose": 47.83,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TMUS": {
       "symbol": "TMUS",
-      "price": NaN,
-      "prevClose": 155.86,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 156.48,
+      "prevClose": 154.07,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CHTR": {
       "symbol": "CHTR",
-      "price": NaN,
-      "prevClose": 173.47,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 173.14,
+      "prevClose": 172.35,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CMCSA": {
       "symbol": "CMCSA",
-      "price": NaN,
-      "prevClose": 25.79,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 25.54,
+      "prevClose": 25.59,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PARA": {
       "symbol": "PARA",
-      "price": NaN,
-      "prevClose": 1.7,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.67,
+      "prevClose": 1.6,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WBD": {
       "symbol": "WBD",
@@ -1011,9 +1011,9 @@
     },
     "FOX": {
       "symbol": "FOX",
-      "price": NaN,
-      "prevClose": 61.93,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 60.95,
+      "prevClose": 61.59,
+      "updated": "2026-12-17 18:46 ET"
     },
     "EA": {
       "symbol": "EA",
@@ -1023,117 +1023,117 @@
     },
     "TTWO": {
       "symbol": "TTWO",
-      "price": NaN,
-      "prevClose": 207.68,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 205.49,
+      "prevClose": 201.58,
+      "updated": "2026-12-17 18:46 ET"
     },
     "U": {
       "symbol": "U",
-      "price": NaN,
-      "prevClose": 47.71,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 47.37,
+      "prevClose": 46.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "Z": {
       "symbol": "Z",
-      "price": NaN,
-      "prevClose": 27.62,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 27.23,
+      "prevClose": 27.14,
+      "updated": "2026-12-17 18:46 ET"
     },
     "OPEN": {
       "symbol": "OPEN",
-      "price": NaN,
-      "prevClose": 0.93,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.0,
+      "prevClose": 0.92,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CSGP": {
       "symbol": "CSGP",
-      "price": NaN,
-      "prevClose": 30.09,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 30.42,
+      "prevClose": 29.84,
+      "updated": "2026-12-17 18:46 ET"
     },
     "EXPE": {
       "symbol": "EXPE",
-      "price": NaN,
-      "prevClose": 228.86,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 233.66,
+      "prevClose": 229.88,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BKNG": {
       "symbol": "BKNG",
-      "price": NaN,
-      "prevClose": 146.51,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 148.21,
+      "prevClose": 146.09,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LULU": {
       "symbol": "LULU",
-      "price": NaN,
-      "prevClose": 90.46,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 92.37,
+      "prevClose": 90.5,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CROX": {
       "symbol": "CROX",
-      "price": NaN,
-      "prevClose": 142.13,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 144.56,
+      "prevClose": 143.47,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DECK": {
       "symbol": "DECK",
-      "price": NaN,
-      "prevClose": 73.0,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 74.42,
+      "prevClose": 73.81,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UAA": {
       "symbol": "UAA",
-      "price": NaN,
-      "prevClose": 3.91,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 4.08,
+      "prevClose": 4.07,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VFC": {
       "symbol": "VFC",
-      "price": NaN,
+      "price": 18.01,
       "prevClose": 17.47,
-      "updated": "2026-12-16 20:32 ET"
+      "updated": "2026-12-17 18:46 ET"
     },
     "FUBO": {
       "symbol": "FUBO",
-      "price": NaN,
-      "prevClose": 4.78,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 4.86,
+      "prevClose": 4.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DDOG": {
       "symbol": "DDOG",
-      "price": NaN,
-      "prevClose": 187.03,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 201.23,
+      "prevClose": 186.3,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CRWD": {
       "symbol": "CRWD",
-      "price": NaN,
-      "prevClose": 231.75,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 241.1,
+      "prevClose": 235.13,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ZS": {
       "symbol": "ZS",
-      "price": NaN,
-      "prevClose": 258.48,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 268.91,
+      "prevClose": 262.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "OKTA": {
       "symbol": "OKTA",
-      "price": NaN,
-      "prevClose": 206.54,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 212.77,
+      "prevClose": 209.54,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PANW": {
       "symbol": "PANW",
-      "price": NaN,
-      "prevClose": 439.64,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 465.99,
+      "prevClose": 455.27,
+      "updated": "2026-12-17 18:46 ET"
     },
     "FTNT": {
       "symbol": "FTNT",
-      "price": NaN,
-      "prevClose": 171.6,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 179.48,
+      "prevClose": 174.13,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CYBR": {
       "symbol": "CYBR",
@@ -1143,51 +1143,51 @@
     },
     "S": {
       "symbol": "S",
-      "price": NaN,
-      "prevClose": 31.83,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 32.06,
+      "prevClose": 31.85,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MDB": {
       "symbol": "MDB",
-      "price": NaN,
-      "prevClose": 258.86,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 269.76,
+      "prevClose": 259.25,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TEAM": {
       "symbol": "TEAM",
-      "price": NaN,
-      "prevClose": 123.56,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 128.94,
+      "prevClose": 122.45,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WDAY": {
       "symbol": "WDAY",
-      "price": NaN,
-      "prevClose": 161.22,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 162.49,
+      "prevClose": 160.31,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VEEV": {
       "symbol": "VEEV",
-      "price": NaN,
-      "prevClose": 262.99,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 265.42,
+      "prevClose": 266.35,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BILL": {
       "symbol": "BILL",
-      "price": NaN,
-      "prevClose": 61.71,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 61.84,
+      "prevClose": 61.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AFRM": {
       "symbol": "AFRM",
-      "price": NaN,
-      "prevClose": 64.3,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 68.5,
+      "prevClose": 66.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UPST": {
       "symbol": "UPST",
-      "price": NaN,
-      "prevClose": 15.59,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 17.42,
+      "prevClose": 16.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LC": {
       "symbol": "LC",
@@ -1197,93 +1197,93 @@
     },
     "NU": {
       "symbol": "NU",
-      "price": NaN,
-      "prevClose": 12.54,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 12.64,
+      "prevClose": 12.32,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MELI": {
       "symbol": "MELI",
-      "price": NaN,
-      "prevClose": 1394.98,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1445.32,
+      "prevClose": 1418.38,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SE": {
       "symbol": "SE",
-      "price": NaN,
-      "prevClose": 73.23,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 71.93,
+      "prevClose": 71.19,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GRAB": {
       "symbol": "GRAB",
-      "price": NaN,
-      "prevClose": 2.74,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 2.69,
+      "prevClose": 2.67,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CPNG": {
       "symbol": "CPNG",
-      "price": NaN,
-      "prevClose": 17.39,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 17.52,
+      "prevClose": 17.71,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TOST": {
       "symbol": "TOST",
-      "price": NaN,
-      "prevClose": 31.06,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 32.31,
+      "prevClose": 31.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CHWY": {
       "symbol": "CHWY",
-      "price": NaN,
-      "prevClose": 26.1,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 25.69,
+      "prevClose": 25.53,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ETSY": {
       "symbol": "ETSY",
-      "price": NaN,
-      "prevClose": 71.73,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 73.19,
+      "prevClose": 74.21,
+      "updated": "2026-12-17 18:46 ET"
     },
     "W": {
       "symbol": "W",
-      "price": NaN,
-      "prevClose": 88.94,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 94.51,
+      "prevClose": 93.26,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CVNA": {
       "symbol": "CVNA",
-      "price": NaN,
-      "prevClose": 76.35,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 77.37,
+      "prevClose": 76.74,
+      "updated": "2026-12-17 18:46 ET"
     },
     "KMX": {
       "symbol": "KMX",
-      "price": NaN,
-      "prevClose": 48.05,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 56.29,
+      "prevClose": 49.42,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AN": {
       "symbol": "AN",
-      "price": NaN,
-      "prevClose": 172.17,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 171.3,
+      "prevClose": 170.2,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LAD": {
       "symbol": "LAD",
-      "price": NaN,
-      "prevClose": 276.93,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 284.9,
+      "prevClose": 276.7,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ABG": {
       "symbol": "ABG",
-      "price": NaN,
-      "prevClose": 197.43,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 201.88,
+      "prevClose": 195.8,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PAG": {
       "symbol": "PAG",
-      "price": NaN,
-      "prevClose": 212.37,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 212.37,
+      "prevClose": 212.0,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GES": {
       "symbol": "GES",
@@ -1293,57 +1293,57 @@
     },
     "GME": {
       "symbol": "GME",
-      "price": NaN,
-      "prevClose": 20.64,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 21.23,
+      "prevClose": 20.85,
+      "updated": "2026-12-17 18:46 ET"
     },
     "AMC": {
       "symbol": "AMC",
-      "price": NaN,
-      "prevClose": 3.87,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 3.65,
+      "prevClose": 3.49,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BB": {
       "symbol": "BB",
-      "price": NaN,
-      "prevClose": 11.16,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.71,
+      "prevClose": 11.44,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BBBY": {
       "symbol": "BBBY",
-      "price": 1.08,
-      "prevClose": 1.08,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.06,
+      "prevClose": 1.06,
+      "updated": "2026-12-17 18:46 ET"
     },
     "KOSS": {
       "symbol": "KOSS",
-      "price": NaN,
-      "prevClose": 3.26,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 3.18,
+      "prevClose": 3.12,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SNDL": {
       "symbol": "SNDL",
-      "price": NaN,
-      "prevClose": 1.32,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.35,
+      "prevClose": 1.33,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CLOV": {
       "symbol": "CLOV",
-      "price": NaN,
-      "prevClose": 3.74,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 4.21,
+      "prevClose": 3.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "WKHS": {
       "symbol": "WKHS",
-      "price": NaN,
-      "prevClose": 2.38,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 2.33,
+      "prevClose": 2.26,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SPCE": {
       "symbol": "SPCE",
-      "price": NaN,
+      "price": 1.09,
       "prevClose": 1.07,
-      "updated": "2026-12-16 20:32 ET"
+      "updated": "2026-12-17 18:46 ET"
     },
     "SKLZ": {
       "symbol": "SKLZ",
@@ -1353,57 +1353,57 @@
     },
     "CLNE": {
       "symbol": "CLNE",
-      "price": NaN,
-      "prevClose": 1.1,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.17,
+      "prevClose": 1.12,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TLRY": {
       "symbol": "TLRY",
-      "price": NaN,
-      "prevClose": 1.8,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.84,
+      "prevClose": 1.78,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CGC": {
       "symbol": "CGC",
-      "price": NaN,
-      "prevClose": 0.44,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 0.44,
+      "prevClose": 0.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ACB": {
       "symbol": "ACB",
-      "price": NaN,
-      "prevClose": 3.76,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 4.13,
+      "prevClose": 3.85,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SIRI": {
       "symbol": "SIRI",
-      "price": NaN,
-      "prevClose": 31.31,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 31.25,
+      "prevClose": 30.91,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PLUG": {
       "symbol": "PLUG",
-      "price": NaN,
-      "prevClose": 1.01,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.07,
+      "prevClose": 1.0,
+      "updated": "2026-12-17 18:46 ET"
     },
     "FCEL": {
       "symbol": "FCEL",
-      "price": NaN,
-      "prevClose": 7.53,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 7.49,
+      "prevClose": 8.02,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BE": {
       "symbol": "BE",
-      "price": NaN,
-      "prevClose": 178.16,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 212.21,
+      "prevClose": 192.02,
+      "updated": "2026-12-17 18:46 ET"
     },
     "QS": {
       "symbol": "QS",
-      "price": NaN,
-      "prevClose": 2.6,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 2.66,
+      "prevClose": 2.58,
+      "updated": "2026-12-17 18:46 ET"
     },
     "NKLA": {
       "symbol": "NKLA",
@@ -1419,69 +1419,69 @@
     },
     "WOOF": {
       "symbol": "WOOF",
-      "price": NaN,
+      "price": 1.41,
       "prevClose": 1.42,
-      "updated": "2026-12-16 20:32 ET"
+      "updated": "2026-12-17 18:46 ET"
     },
     "BARK": {
       "symbol": "BARK",
-      "price": NaN,
-      "prevClose": 9.57,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 9.55,
+      "prevClose": 9.51,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CPRI": {
       "symbol": "CPRI",
-      "price": NaN,
-      "prevClose": 14.47,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 14.58,
+      "prevClose": 14.33,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BBWI": {
       "symbol": "BBWI",
-      "price": NaN,
-      "prevClose": 14.95,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 14.37,
+      "prevClose": 14.77,
+      "updated": "2026-12-17 18:46 ET"
     },
     "PTON": {
       "symbol": "PTON",
-      "price": NaN,
-      "prevClose": 5.15,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 5.6,
+      "prevClose": 5.33,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BYND": {
       "symbol": "BYND",
-      "price": NaN,
-      "prevClose": 10.69,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 7.95,
+      "prevClose": 8.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "OUST": {
       "symbol": "OUST",
-      "price": NaN,
-      "prevClose": 25.5,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 29.0,
+      "prevClose": 26.37,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LAZR": {
       "symbol": "LAZR",
-      "price": NaN,
-      "prevClose": 28.25,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 32.3,
+      "prevClose": 29.92,
+      "updated": "2026-12-17 18:46 ET"
     },
     "LIDR": {
       "symbol": "LIDR",
-      "price": NaN,
-      "prevClose": 0.59,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 0.75,
+      "prevClose": 1.07,
+      "updated": "2026-12-17 18:46 ET"
     },
     "JMIA": {
       "symbol": "JMIA",
-      "price": NaN,
-      "prevClose": 4.37,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 4.4,
+      "prevClose": 3.91,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VIPS": {
       "symbol": "VIPS",
-      "price": NaN,
-      "prevClose": 11.94,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.87,
+      "prevClose": 11.76,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BGFV": {
       "symbol": "BGFV",
@@ -1491,225 +1491,225 @@
     },
     "PRPL": {
       "symbol": "PRPL",
-      "price": NaN,
-      "prevClose": 0.7,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 0.8,
+      "prevClose": 0.74,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CRSR": {
       "symbol": "CRSR",
-      "price": NaN,
-      "prevClose": 10.74,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.29,
+      "prevClose": 10.69,
+      "updated": "2026-12-17 18:46 ET"
     },
     "APPS": {
       "symbol": "APPS",
-      "price": NaN,
-      "prevClose": 7.55,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 8.19,
+      "prevClose": 7.5,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UWMC": {
       "symbol": "UWMC",
-      "price": NaN,
-      "prevClose": 1.07,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 1.03,
+      "prevClose": 0.99,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RKT": {
       "symbol": "RKT",
-      "price": NaN,
-      "prevClose": 15.37,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 15.19,
+      "prevClose": 15.52,
+      "updated": "2026-12-17 18:46 ET"
     },
     "IONQ": {
       "symbol": "IONQ",
-      "price": NaN,
-      "prevClose": 29.76,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 33.05,
+      "prevClose": 29.97,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RGTI": {
       "symbol": "RGTI",
-      "price": NaN,
-      "prevClose": 10.69,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 11.25,
+      "prevClose": 10.42,
+      "updated": "2026-12-17 18:46 ET"
     },
     "QUBT": {
       "symbol": "QUBT",
-      "price": NaN,
-      "prevClose": 5.2,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 5.63,
+      "prevClose": 5.05,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ARQQ": {
       "symbol": "ARQQ",
-      "price": NaN,
-      "prevClose": 15.75,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 16.87,
+      "prevClose": 13.97,
+      "updated": "2026-12-17 18:46 ET"
     },
     "QMCO": {
       "symbol": "QMCO",
-      "price": NaN,
-      "prevClose": 15.31,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 18.71,
+      "prevClose": 15.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SPY": {
       "symbol": "SPY",
-      "price": NaN,
-      "prevClose": 688.57,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 719.14,
+      "prevClose": 696.15,
+      "updated": "2026-12-17 18:46 ET"
     },
     "QQQ": {
       "symbol": "QQQ",
-      "price": NaN,
-      "prevClose": 626.53,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 667.39,
+      "prevClose": 638.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "IWM": {
       "symbol": "IWM",
-      "price": NaN,
-      "prevClose": 256.57,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 264.92,
+      "prevClose": 258.54,
+      "updated": "2026-12-17 18:46 ET"
     },
     "DIA": {
       "symbol": "DIA",
-      "price": NaN,
-      "prevClose": 477.56,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 490.23,
+      "prevClose": 479.43,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VTI": {
       "symbol": "VTI",
-      "price": NaN,
-      "prevClose": 340.26,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 354.71,
+      "prevClose": 343.82,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VOO": {
       "symbol": "VOO",
-      "price": NaN,
-      "prevClose": 633.02,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 660.95,
+      "prevClose": 639.83,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ARKK": {
       "symbol": "ARKK",
-      "price": NaN,
-      "prevClose": 69.44,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 74.97,
+      "prevClose": 71.04,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ARKG": {
       "symbol": "ARKG",
-      "price": NaN,
-      "prevClose": 41.47,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 46.66,
+      "prevClose": 43.9,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ARKW": {
       "symbol": "ARKW",
-      "price": NaN,
-      "prevClose": 133.74,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 142.78,
+      "prevClose": 136.21,
+      "updated": "2026-12-17 18:46 ET"
     },
     "ARKF": {
       "symbol": "ARKF",
-      "price": NaN,
-      "prevClose": 38.21,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 39.72,
+      "prevClose": 38.3,
+      "updated": "2026-12-17 18:46 ET"
     },
     "GLD": {
       "symbol": "GLD",
-      "price": NaN,
-      "prevClose": 339.13,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 339.19,
+      "prevClose": 335.09,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SLV": {
       "symbol": "SLV",
-      "price": NaN,
-      "prevClose": 38.58,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 39.29,
+      "prevClose": 38.25,
+      "updated": "2026-12-17 18:46 ET"
     },
     "USO": {
       "symbol": "USO",
-      "price": NaN,
-      "prevClose": 127.39,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 136.02,
+      "prevClose": 132.34,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UNG": {
       "symbol": "UNG",
-      "price": NaN,
-      "prevClose": 10.85,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 10.28,
+      "prevClose": 10.94,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TLT": {
       "symbol": "TLT",
-      "price": NaN,
-      "prevClose": 82.33,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 80.58,
+      "prevClose": 81.64,
+      "updated": "2026-12-17 18:46 ET"
     },
     "HYG": {
       "symbol": "HYG",
-      "price": NaN,
-      "prevClose": 76.07,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 76.26,
+      "prevClose": 76.08,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MSTR": {
       "symbol": "MSTR",
-      "price": NaN,
-      "prevClose": 56.76,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 58.8,
+      "prevClose": 53.63,
+      "updated": "2026-12-17 18:46 ET"
     },
     "MARA": {
       "symbol": "MARA",
-      "price": NaN,
-      "prevClose": 4.31,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 4.7,
+      "prevClose": 4.35,
+      "updated": "2026-12-17 18:46 ET"
     },
     "RIOT": {
       "symbol": "RIOT",
-      "price": NaN,
-      "prevClose": 16.28,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 17.52,
+      "prevClose": 16.74,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CLSK": {
       "symbol": "CLSK",
-      "price": NaN,
-      "prevClose": 4.35,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 5.07,
+      "prevClose": 4.46,
+      "updated": "2026-12-17 18:46 ET"
     },
     "CIFR": {
       "symbol": "CIFR",
-      "price": NaN,
-      "prevClose": 6.28,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 7.44,
+      "prevClose": 6.59,
+      "updated": "2026-12-17 18:46 ET"
     },
     "BITI": {
       "symbol": "BITI",
-      "price": NaN,
-      "prevClose": 60.5,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 59.31,
+      "prevClose": 62.64,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SOXL": {
       "symbol": "SOXL",
-      "price": NaN,
-      "prevClose": 30.14,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 45.1,
+      "prevClose": 35.96,
+      "updated": "2026-12-17 18:46 ET"
     },
     "TQQQ": {
       "symbol": "TQQQ",
-      "price": NaN,
-      "prevClose": 42.94,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 51.51,
+      "prevClose": 45.45,
+      "updated": "2026-12-17 18:46 ET"
     },
     "SQQQ": {
       "symbol": "SQQQ",
-      "price": NaN,
-      "prevClose": 50.64,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 41.35,
+      "prevClose": 47.66,
+      "updated": "2026-12-17 18:46 ET"
     },
     "UVXY": {
       "symbol": "UVXY",
-      "price": NaN,
-      "prevClose": 23.79,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 19.31,
+      "prevClose": 22.49,
+      "updated": "2026-12-17 18:46 ET"
     },
     "VXX": {
       "symbol": "VXX",
-      "price": NaN,
-      "prevClose": 23.42,
-      "updated": "2026-12-16 20:32 ET"
+      "price": 20.37,
+      "prevClose": 22.47,
+      "updated": "2026-12-17 18:46 ET"
     }
   }
 }
